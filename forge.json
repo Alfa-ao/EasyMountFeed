@@ -1,0 +1,19 @@
+{
+    "name": "EasyMountFeed",
+    "description": "",
+    "type": "Addon",
+    "version": "1.0.0",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Alfa-ao"
+        }
+    ],
+    "require": {
+        "useCommonScripts": true,
+        "api": "18.0.00.25"
+    },
+    "files": {
+        "Scripts/Main.lua": 10
+    }
+}

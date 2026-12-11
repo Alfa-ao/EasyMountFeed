@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<WidgetButton>
+	<Name>exoMount</Name>
+    <Header>
+        <Prototype href="CheckBox.Prototype.(WidgetButton).xdb" />
+    </Header>
+    <Placement>
+		<X>
+			<Align>WIDGET_ALIGN_LOW</Align>
+			<Pos>135</Pos>
+		</X>
+		<Y>
+			<Align>WIDGET_ALIGN_HIGH</Align>
+			<HighPos>20</HighPos>
+		</Y>
+	</Placement>
+</WidgetButton>

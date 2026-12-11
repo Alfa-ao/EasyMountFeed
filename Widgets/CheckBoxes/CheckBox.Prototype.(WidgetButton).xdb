@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<WidgetButton>
+	<Header>
+		<isPrototype>true</isPrototype>
+	</Header>
+	<Placement>
+		<X>
+			<Size>26</Size>
+		</X>
+		<Y>
+			<Size>24</Size>
+		</Y>
+	</Placement>
+	<IgnoreDblClick>true</IgnoreDblClick>
+	<Variants>
+		<Item>
+			<LayerHighlight href="../../Textures/CheckBox/Highlight/Highlight.(WidgetLayerSimpleTexture).xdb" />
+			<StateNormal>
+				<LayerMain href="../../Textures/CheckBox/Box/Box.(WidgetLayerSimpleTexture).xdb" />
+			</StateNormal>
+			<ReactionOnUp>true</ReactionOnUp>
+			<Reaction>OnClick</Reaction>
+		</Item>
+		<Item>
+			<LayerHighlight href="../../Textures/CheckBox/Highlight/Highlight.(WidgetLayerSimpleTexture).xdb" />
+			<StateNormal>
+				<LayerMain href="../../Textures/CheckBox/Checked/Checked.(WidgetLayerSimpleTexture).xdb" />
+			</StateNormal>
+			<ReactionOnUp>true</ReactionOnUp>
+			<Reaction>OnClick</Reaction>
+		</Item>
+	</Variants>
+</WidgetButton>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WidgetForm>
+	<Name>EasyMountFeed</Name>
+	<Priority>0</Priority>
+	<Children>
+		<Item href="CheckBoxes/exoMount.(WidgetButton).xdb" />
+		<Item href="CheckBoxes/mount.(WidgetButton).xdb" />
+	</Children>
+	<Placement>
+		<X>
+			<Align>WIDGET_ALIGN_BOTH</Align>
+		</X>
+		<Y>
+			<Align>WIDGET_ALIGN_BOTH</Align>
+		</Y>
+	</Placement>
+	<PickChildrenOnly>true</PickChildrenOnly>
+</WidgetForm>

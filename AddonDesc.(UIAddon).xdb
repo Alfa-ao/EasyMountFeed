@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UIAddon>
+    <Name>EasyMountFeed</Name>
+    <Form href="Widgets/Main.(WidgetForm).xdb" />
+    <userAddonInfo>
+        <name href="AddonName.txt" />
+        <description href="AddonDescription.txt" />
+        <author>Alfa-ao</author>
+        <version>1.0.0</version>
+        <apiVersion>18000000</apiVersion>
+        <useCommonScripts>true</useCommonScripts>
+    </userAddonInfo>
+    <ScriptFileRefs>
+        <Item href="Scripts/Main.lua" />
+    </ScriptFileRefs>
+</UIAddon>

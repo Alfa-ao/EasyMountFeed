@@ -1,0 +1,1132 @@
+common.GetAddonMainForm = {
+    ContextStable (WidgetForm) = {
+        MainPanel (WidgetPanel) = {
+            StableTab (WidgetPanel) = {
+                Name (WidgetTextView),
+                SkinSelect (WidgetPanel) = {
+                    Previous (WidgetButton),
+                    Next (WidgetButton),
+                    Slots (WidgetPanel) = {
+                        SkinSlot09 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        SkinSlot08 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        SkinSlot07 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        SkinSlot06 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        SkinSlot05 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        SkinSlot04 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        SkinSlot03 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        SkinSlot02 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        SkinSlot01 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                    },
+                },
+                MountSelect (WidgetPanel) = {
+                    Previous (WidgetButton),
+                    Next (WidgetButton),
+                    Slots (WidgetPanel) = {
+                        MountSlot14 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Locked (WidgetPanel),
+                            Selected (WidgetPanel),
+                            TopLeftIcon (WidgetPanel),
+                            StatIcon (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            ContextBuy (WidgetPanel) = {
+                                Plus (WidgetButton),
+                            },
+                            Star (WidgetPanel),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                            Skins (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        MountSlot13 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Locked (WidgetPanel),
+                            Selected (WidgetPanel),
+                            TopLeftIcon (WidgetPanel),
+                            StatIcon (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            ContextBuy (WidgetPanel) = {
+                                Plus (WidgetButton),
+                            },
+                            Star (WidgetPanel),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                            Skins (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        MountSlot12 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Locked (WidgetPanel),
+                            Selected (WidgetPanel),
+                            TopLeftIcon (WidgetPanel),
+                            StatIcon (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            ContextBuy (WidgetPanel) = {
+                                Plus (WidgetButton),
+                            },
+                            Star (WidgetPanel),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                            Skins (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        MountSlot11 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Locked (WidgetPanel),
+                            Selected (WidgetPanel),
+                            TopLeftIcon (WidgetPanel),
+                            StatIcon (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            ContextBuy (WidgetPanel) = {
+                                Plus (WidgetButton),
+                            },
+                            Star (WidgetPanel),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                            Skins (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        MountSlot10 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Locked (WidgetPanel),
+                            Selected (WidgetPanel),
+                            TopLeftIcon (WidgetPanel),
+                            StatIcon (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            ContextBuy (WidgetPanel) = {
+                                Plus (WidgetButton),
+                            },
+                            Star (WidgetPanel),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                            Skins (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        MountSlot09 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Locked (WidgetPanel),
+                            Selected (WidgetPanel),
+                            TopLeftIcon (WidgetPanel),
+                            StatIcon (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            ContextBuy (WidgetPanel) = {
+                                Plus (WidgetButton),
+                            },
+                            Star (WidgetPanel),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                            Skins (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        MountSlot08 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Locked (WidgetPanel),
+                            Selected (WidgetPanel),
+                            TopLeftIcon (WidgetPanel),
+                            StatIcon (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            ContextBuy (WidgetPanel) = {
+                                Plus (WidgetButton),
+                            },
+                            Star (WidgetPanel),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                            Skins (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        MountSlot07 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Locked (WidgetPanel),
+                            Selected (WidgetPanel),
+                            TopLeftIcon (WidgetPanel),
+                            StatIcon (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            ContextBuy (WidgetPanel) = {
+                                Plus (WidgetButton),
+                            },
+                            Star (WidgetPanel),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                            Skins (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        MountSlot06 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Locked (WidgetPanel),
+                            Selected (WidgetPanel),
+                            TopLeftIcon (WidgetPanel),
+                            StatIcon (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            ContextBuy (WidgetPanel) = {
+                                Plus (WidgetButton),
+                            },
+                            Star (WidgetPanel),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                            Skins (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        MountSlot05 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Locked (WidgetPanel),
+                            Selected (WidgetPanel),
+                            TopLeftIcon (WidgetPanel),
+                            StatIcon (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            ContextBuy (WidgetPanel) = {
+                                Plus (WidgetButton),
+                            },
+                            Star (WidgetPanel),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                            Skins (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        MountSlot04 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Locked (WidgetPanel),
+                            Selected (WidgetPanel),
+                            TopLeftIcon (WidgetPanel),
+                            StatIcon (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            ContextBuy (WidgetPanel) = {
+                                Plus (WidgetButton),
+                            },
+                            Star (WidgetPanel),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                            Skins (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        MountSlot03 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Locked (WidgetPanel),
+                            Selected (WidgetPanel),
+                            TopLeftIcon (WidgetPanel),
+                            StatIcon (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            ContextBuy (WidgetPanel) = {
+                                Plus (WidgetButton),
+                            },
+                            Star (WidgetPanel),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                            Skins (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        MountSlot02 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Locked (WidgetPanel),
+                            Selected (WidgetPanel),
+                            TopLeftIcon (WidgetPanel),
+                            StatIcon (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            ContextBuy (WidgetPanel) = {
+                                Plus (WidgetButton),
+                            },
+                            Star (WidgetPanel),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                            Skins (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        MountSlot01 (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Locked (WidgetPanel),
+                            Selected (WidgetPanel),
+                            TopLeftIcon (WidgetPanel),
+                            StatIcon (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            ContextBuy (WidgetPanel) = {
+                                Plus (WidgetButton),
+                            },
+                            Star (WidgetPanel),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                            Skins (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                    },
+                },
+                MetamorphPanel (WidgetPanel) = {
+                    Slot (WidgetPanel) = {
+                        Frame (WidgetPanel) = {
+                            Icon (WidgetPanel),
+                        },
+                        Selected (WidgetPanel),
+                        Blink (WidgetPanel),
+                        Button (WidgetButton),
+                    },
+                    MetamorphName (WidgetTextView),
+                    SpeedUp (WidgetPanel) = {
+                        Icon (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Pressed (WidgetPanel),
+                            Count (WidgetTextView),
+                            Button (WidgetButton),
+                        },
+                        Plus (WidgetButton),
+                        Countdown (WidgetTextView),
+                    },
+                    MountRank (WidgetPanel) = {
+                        MetamorphStar (WidgetPanel) = {
+                            Highlight (WidgetPanel),
+                        },
+                        MetamorphStar (WidgetPanel) = {
+                            Highlight (WidgetPanel),
+                        },
+                        MetamorphStar (WidgetPanel) = {
+                            Highlight (WidgetPanel),
+                        },
+                        MetamorphStar (WidgetPanel) = {
+                            Highlight (WidgetPanel),
+                        },
+                        MetamorphStar (WidgetPanel) = {
+                            Highlight (WidgetPanel),
+                        },
+                        MetamorphStar (WidgetPanel) = {
+                            Highlight (WidgetPanel),
+                        },
+                        MetamorphStar (WidgetPanel) = {
+                            Highlight (WidgetPanel),
+                        },
+                    },
+                },
+                MetamorphUnlockPanel (WidgetPanel) = {
+                    Slot (WidgetPanel) = {
+                        Frame (WidgetPanel) = {
+                            Icon (WidgetPanel),
+                        },
+                        Selected (WidgetPanel),
+                        Blink (WidgetPanel),
+                        Button (WidgetButton),
+                    },
+                    MetamorphName (WidgetTextView),
+                    MetamorphDesc (WidgetTextView),
+                },
+                MountStats (WidgetPanel) = {
+                    Top (WidgetPanel) = {
+                        Health (WidgetTextView),
+                        Speed (WidgetTextView),
+                        Regen (WidgetTextView),
+                        Summon (WidgetTextView),
+                    },
+                    Bottom (WidgetPanel) = {
+                        Level (WidgetTextView),
+                        ExpLabel (WidgetTextView),
+                        Exp (WidgetTextView),
+                        ExpBarBack (WidgetPanel),
+                        FeedingLabel (WidgetTextView),
+                        Feeding (WidgetTextView),
+                        Hunger (WidgetTextView),
+                        Food (WidgetPanel) = {
+                            Food (WidgetTextView),
+                            ContextBuy (WidgetPanel) = {
+                                Plus (WidgetButton),
+                            },
+                        },
+                        FeedSpinner (WidgetPanel) = {
+                            BtnLeft (WidgetButton),
+                            BtnRight (WidgetButton),
+                            Edit (WidgetEditLine),
+                        },
+                        Limit (WidgetTextView),
+                        ExpBar (WidgetPanel),
+                    },
+                },
+                MetamorphLocked (WidgetPanel),
+                GoldenCorner (WidgetPanel) = {
+                    CornerCross (WidgetButton),
+                },
+                RankLabel (WidgetTextView),
+                MountRank (WidgetPanel) = {
+                    Star (WidgetPanel) = {
+                        Highlight (WidgetPanel),
+                    },
+                    Star (WidgetPanel) = {
+                        Highlight (WidgetPanel),
+                    },
+                    Star (WidgetPanel) = {
+                        Highlight (WidgetPanel),
+                    },
+                    Star (WidgetPanel) = {
+                        Highlight (WidgetPanel),
+                    },
+                    Star (WidgetPanel) = {
+                        Highlight (WidgetPanel),
+                    },
+                    Star (WidgetPanel) = {
+                        Highlight (WidgetPanel),
+                    },
+                    Star (WidgetPanel) = {
+                        Highlight (WidgetPanel),
+                    },
+                },
+                WindowHeader (WidgetPanel) = {
+                    HeaderText (WidgetTextView),
+                },
+                ButtonMount (WidgetButton),
+                ButtonFeed (WidgetButton),
+                ButtonDismiss (WidgetButton),
+            },
+            ExoTab (WidgetPanel) = {
+                Talents (WidgetPanel) = {
+                    Chains (WidgetPanel),
+                    Talent (WidgetPanel) = {
+                        Button (WidgetButton),
+                        Frame (WidgetPanel),
+                        Slot (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Use (WidgetButton),
+                            Lock (WidgetPanel),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        Lock (WidgetPanel),
+                    },
+                    Talent (WidgetPanel) = {
+                        Button (WidgetButton),
+                        Frame (WidgetPanel),
+                        Slot (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Use (WidgetButton),
+                            Lock (WidgetPanel),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        Lock (WidgetPanel),
+                    },
+                    Talent (WidgetPanel) = {
+                        Button (WidgetButton),
+                        Frame (WidgetPanel),
+                        Slot (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Use (WidgetButton),
+                            Lock (WidgetPanel),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        Lock (WidgetPanel),
+                    },
+                },
+                MountStats (WidgetPanel) = {
+                    Top (WidgetPanel) = {
+                        Health (WidgetTextView),
+                        Speed (WidgetTextView),
+                        Regen (WidgetTextView),
+                        Summon (WidgetTextView),
+                    },
+                    Bottom (WidgetPanel) = {
+                        Level (WidgetTextView),
+                        ExpLabel (WidgetTextView),
+                        Exp (WidgetTextView),
+                        ExpBarBack (WidgetPanel),
+                        FeedingLabel (WidgetTextView),
+                        Feeding (WidgetTextView),
+                        Hunger (WidgetTextView),
+                        Food (WidgetPanel) = {
+                            Food (WidgetTextView),
+                            ContextBuy (WidgetPanel) = {
+                                Plus (WidgetButton),
+                            },
+                        },
+                        FeedSpinner (WidgetPanel) = {
+                            BtnLeft (WidgetButton),
+                            BtnRight (WidgetButton),
+                            Edit (WidgetEditLine),
+                        },
+                        Limit (WidgetTextView),
+                        ExpBar (WidgetPanel),
+                    },
+                },
+                Name (WidgetTextView),
+                SkinSelect (WidgetPanel) = {
+                    Previous (WidgetButton),
+                    Next (WidgetButton),
+                    Slots (WidgetPanel) = {
+                        Slot (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        Slot (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        Slot (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        Slot (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        Slot (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        Slot (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        Slot (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        Slot (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        Slot (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        Slot (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        Slot (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        Slot (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        Slot (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        Slot (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        Slot (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        Slot (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        Slot (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                        Slot (WidgetPanel) = {
+                            Frame (WidgetPanel) = {
+                                Icon (WidgetPanel),
+                            },
+                            Selected (WidgetPanel),
+                            Blink (WidgetPanel),
+                            Button (WidgetButton),
+                            Shield (WidgetPanel) = {
+                                Label (WidgetTextView),
+                            },
+                        },
+                    },
+                },
+                Selector (WidgetPanel) = {
+                    Slots (WidgetPanel) = {
+                        Previous (WidgetButton),
+                        Next (WidgetButton),
+                        Container (WidgetPanel) = {
+                            Slot (WidgetPanel) = {
+                                Frame (WidgetPanel) = {
+                                    Icon (WidgetPanel),
+                                },
+                                Selected (WidgetPanel),
+                                Blink (WidgetPanel),
+                                Button (WidgetButton),
+                                Use (WidgetButton),
+                                Lock (WidgetPanel),
+                                Shield (WidgetPanel) = {
+                                    Label (WidgetTextView),
+                                },
+                            },
+                            Slot (WidgetPanel) = {
+                                Frame (WidgetPanel) = {
+                                    Icon (WidgetPanel),
+                                },
+                                Selected (WidgetPanel),
+                                Blink (WidgetPanel),
+                                Button (WidgetButton),
+                                Use (WidgetButton),
+                                Lock (WidgetPanel),
+                                Shield (WidgetPanel) = {
+                                    Label (WidgetTextView),
+                                },
+                            },
+                            Slot (WidgetPanel) = {
+                                Frame (WidgetPanel) = {
+                                    Icon (WidgetPanel),
+                                },
+                                Selected (WidgetPanel),
+                                Blink (WidgetPanel),
+                                Button (WidgetButton),
+                                Use (WidgetButton),
+                                Lock (WidgetPanel),
+                                Shield (WidgetPanel) = {
+                                    Label (WidgetTextView),
+                                },
+                            },
+                            Slot (WidgetPanel) = {
+                                Frame (WidgetPanel) = {
+                                    Icon (WidgetPanel),
+                                },
+                                Selected (WidgetPanel),
+                                Blink (WidgetPanel),
+                                Button (WidgetButton),
+                                Use (WidgetButton),
+                                Lock (WidgetPanel),
+                                Shield (WidgetPanel) = {
+                                    Label (WidgetTextView),
+                                },
+                            },
+                            Slot (WidgetPanel) = {
+                                Frame (WidgetPanel) = {
+                                    Icon (WidgetPanel),
+                                },
+                                Selected (WidgetPanel),
+                                Blink (WidgetPanel),
+                                Button (WidgetButton),
+                                Use (WidgetButton),
+                                Lock (WidgetPanel),
+                                Shield (WidgetPanel) = {
+                                    Label (WidgetTextView),
+                                },
+                            },
+                            Slot (WidgetPanel) = {
+                                Frame (WidgetPanel) = {
+                                    Icon (WidgetPanel),
+                                },
+                                Selected (WidgetPanel),
+                                Blink (WidgetPanel),
+                                Button (WidgetButton),
+                                Use (WidgetButton),
+                                Lock (WidgetPanel),
+                                Shield (WidgetPanel) = {
+                                    Label (WidgetTextView),
+                                },
+                            },
+                            Slot (WidgetPanel) = {
+                                Frame (WidgetPanel) = {
+                                    Icon (WidgetPanel),
+                                },
+                                Selected (WidgetPanel),
+                                Blink (WidgetPanel),
+                                Button (WidgetButton),
+                                Use (WidgetButton),
+                                Lock (WidgetPanel),
+                                Shield (WidgetPanel) = {
+                                    Label (WidgetTextView),
+                                },
+                            },
+                            Slot (WidgetPanel) = {
+                                Frame (WidgetPanel) = {
+                                    Icon (WidgetPanel),
+                                },
+                                Selected (WidgetPanel),
+                                Blink (WidgetPanel),
+                                Button (WidgetButton),
+                                Use (WidgetButton),
+                                Lock (WidgetPanel),
+                                Shield (WidgetPanel) = {
+                                    Label (WidgetTextView),
+                                },
+                            },
+                            Slot (WidgetPanel) = {
+                                Frame (WidgetPanel) = {
+                                    Icon (WidgetPanel),
+                                },
+                                Selected (WidgetPanel),
+                                Blink (WidgetPanel),
+                                Button (WidgetButton),
+                                Use (WidgetButton),
+                                Lock (WidgetPanel),
+                                Shield (WidgetPanel) = {
+                                    Label (WidgetTextView),
+                                },
+                            },
+                            Slot (WidgetPanel) = {
+                                Frame (WidgetPanel) = {
+                                    Icon (WidgetPanel),
+                                },
+                                Selected (WidgetPanel),
+                                Blink (WidgetPanel),
+                                Button (WidgetButton),
+                                Use (WidgetButton),
+                                Lock (WidgetPanel),
+                                Shield (WidgetPanel) = {
+                                    Label (WidgetTextView),
+                                },
+                            },
+                            Slot (WidgetPanel) = {
+                                Frame (WidgetPanel) = {
+                                    Icon (WidgetPanel),
+                                },
+                                Selected (WidgetPanel),
+                                Blink (WidgetPanel),
+                                Button (WidgetButton),
+                                Use (WidgetButton),
+                                Lock (WidgetPanel),
+                                Shield (WidgetPanel) = {
+                                    Label (WidgetTextView),
+                                },
+                            },
+                            Slot (WidgetPanel) = {
+                                Frame (WidgetPanel) = {
+                                    Icon (WidgetPanel),
+                                },
+                                Selected (WidgetPanel),
+                                Blink (WidgetPanel),
+                                Button (WidgetButton),
+                                Use (WidgetButton),
+                                Lock (WidgetPanel),
+                                Shield (WidgetPanel) = {
+                                    Label (WidgetTextView),
+                                },
+                            },
+                            Slot (WidgetPanel) = {
+                                Frame (WidgetPanel) = {
+                                    Icon (WidgetPanel),
+                                },
+                                Selected (WidgetPanel),
+                                Blink (WidgetPanel),
+                                Button (WidgetButton),
+                                Use (WidgetButton),
+                                Lock (WidgetPanel),
+                                Shield (WidgetPanel) = {
+                                    Label (WidgetTextView),
+                                },
+                            },
+                            Slot (WidgetPanel) = {
+                                Frame (WidgetPanel) = {
+                                    Icon (WidgetPanel),
+                                },
+                                Selected (WidgetPanel),
+                                Blink (WidgetPanel),
+                                Button (WidgetButton),
+                                Use (WidgetButton),
+                                Lock (WidgetPanel),
+                                Shield (WidgetPanel) = {
+                                    Label (WidgetTextView),
+                                },
+                            },
+                            Slot (WidgetPanel) = {
+                                Frame (WidgetPanel) = {
+                                    Icon (WidgetPanel),
+                                },
+                                Selected (WidgetPanel),
+                                Blink (WidgetPanel),
+                                Button (WidgetButton),
+                                Use (WidgetButton),
+                                Lock (WidgetPanel),
+                                Shield (WidgetPanel) = {
+                                    Label (WidgetTextView),
+                                },
+                            },
+                            Slot (WidgetPanel) = {
+                                Frame (WidgetPanel) = {
+                                    Icon (WidgetPanel),
+                                },
+                                Selected (WidgetPanel),
+                                Blink (WidgetPanel),
+                                Button (WidgetButton),
+                                Use (WidgetButton),
+                                Lock (WidgetPanel),
+                                Shield (WidgetPanel) = {
+                                    Label (WidgetTextView),
+                                },
+                            },
+                            Slot (WidgetPanel) = {
+                                Frame (WidgetPanel) = {
+                                    Icon (WidgetPanel),
+                                },
+                                Selected (WidgetPanel),
+                                Blink (WidgetPanel),
+                                Button (WidgetButton),
+                                Use (WidgetButton),
+                                Lock (WidgetPanel),
+                                Shield (WidgetPanel) = {
+                                    Label (WidgetTextView),
+                                },
+                            },
+                            Slot (WidgetPanel) = {
+                                Frame (WidgetPanel) = {
+                                    Icon (WidgetPanel),
+                                },
+                                Selected (WidgetPanel),
+                                Blink (WidgetPanel),
+                                Button (WidgetButton),
+                                Use (WidgetButton),
+                                Lock (WidgetPanel),
+                                Shield (WidgetPanel) = {
+                                    Label (WidgetTextView),
+                                },
+                            },
+                            Slot (WidgetPanel) = {
+                                Frame (WidgetPanel) = {
+                                    Icon (WidgetPanel),
+                                },
+                                Selected (WidgetPanel),
+                                Blink (WidgetPanel),
+                                Button (WidgetButton),
+                                Use (WidgetButton),
+                                Lock (WidgetPanel),
+                                Shield (WidgetPanel) = {
+                                    Label (WidgetTextView),
+                                },
+                            },
+                            Slot (WidgetPanel) = {
+                                Frame (WidgetPanel) = {
+                                    Icon (WidgetPanel),
+                                },
+                                Selected (WidgetPanel),
+                                Blink (WidgetPanel),
+                                Button (WidgetButton),
+                                Use (WidgetButton),
+                                Lock (WidgetPanel),
+                                Shield (WidgetPanel) = {
+                                    Label (WidgetTextView),
+                                },
+                            },
+                            Slot (WidgetPanel) = {
+                                Frame (WidgetPanel) = {
+                                    Icon (WidgetPanel),
+                                },
+                                Selected (WidgetPanel),
+                                Blink (WidgetPanel),
+                                Button (WidgetButton),
+                                Use (WidgetButton),
+                                Lock (WidgetPanel),
+                                Shield (WidgetPanel) = {
+                                    Label (WidgetTextView),
+                                },
+                            },
+                        },
+                    },
+                    Currency (WidgetPanel) = {
+                        Label (WidgetTextView),
+                        ContextBuy (WidgetPanel) = {
+                            Plus (WidgetButton),
+                        },
+                    },
+                    Save (WidgetButton),
+                },
+                GoldenCorner (WidgetPanel) = {
+                    CornerCross (WidgetButton),
+                },
+                WindowHeader (WidgetPanel) = {
+                    HeaderText (WidgetTextView),
+                },
+                ButtonFeed (WidgetButton),
+                ButtonMount (WidgetButton),
+            },
+            ButtonSettings (WidgetButton),
+            TabsPanel (WidgetPanel) = {
+                Stable (WidgetButton),
+                Exo (WidgetButton),
+            },
+            Control3D (WidgetControl3D),
+        },
+    }
+}

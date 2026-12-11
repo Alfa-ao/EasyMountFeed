@@ -1,0 +1,5 @@
+*.cmd
+exclude*
+out*.txt
+test
+Backups
